@@ -1,1 +1,1 @@
-
+Data files and R script for conducting analyses related to "Metabarcoding of New Zealand long-tailed bats reveals diet variation and their potential role in pest suppression in managed plantation forests  "; full publication details TBA.
