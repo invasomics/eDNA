@@ -1,1 +1,1 @@
-Environmental DNA as a detection and quantitative tool for brown bullhead catfish (Ameiurus nebulosus): A comparison with conventional netting; journal details TBA
+Data files and R script for conducting analyses related to "Environmental DNA as a detection and quantitative tool for brown bullhead catfish (Ameiurus nebulosus): A comparison with conventional netting"; https://doi.org/10.1002/edn3.70333
