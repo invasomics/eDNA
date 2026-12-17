@@ -1,1 +1,1 @@
-Relevant data and code files for manuscript under review at Environmental DNA; details to be added later
+Data files and R script for conducting analyses related to "From nest box to neighborhood: Patterns of island biodiversity characterized through eDNA from little blue penguin (Eudyptula minor) nest boxes"; https://doi.org/10.1002/edn3.70302
